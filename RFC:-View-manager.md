@@ -26,3 +26,15 @@ The view manager will try to resolve to a path when asked for a template (`@reso
 `@resolve('aureliaForm', 'unmapped')` will resolve to `my/override/foundation/unmapped.html`.
 
 This is useful if you don't want to map all your views and wish to use the convention in stead.
+
+## Usage
+```js
+@viewManager('myPlugin', 'myComponent')
+export class MyComponent {
+  something;
+
+  somethingChanged(previous, next) {
+    // Do stuff
+  }
+}
+```
