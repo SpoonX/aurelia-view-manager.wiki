@@ -21,6 +21,8 @@ export default {
 ```
 
 ## Resolving
-The view manager will try to resolve to a path when asked for a template (`@resolve('pluginName', 'view')`). It will adhere to the following format: `{{location}}/{{framework}}/{{mapValue}}`. When unable to map to a value, it will default to the name of the view + `.html`. As an example:
+The view manager will try to resolve to a path when asked for a template (`@resolve('pluginName', 'view')`). It will adhere to the following format: `{{location}}/{{framework}}/{{mapValue}}`. When unable to map to a value, it will default to the name of the view + `.html`. As an example, using the config example above:
 
-`@resolve('pluginName', 'view')` will resolve to `my/location/framework-name/view.html`. This is useful if you don't want to map all your views and wish to use the convention in stead.
+`@resolve('aureliaForm', 'unmapped')` will resolve to `my/override/foundation/unmapped.html`.
+
+This is useful if you don't want to map all your views and wish to use the convention in stead.
